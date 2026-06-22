@@ -40,7 +40,8 @@ Privacy-first software, open-source development, self-hosted solutions, backend 
   ],
   "mobile": [
     "React Native",
-    "Android"
+    "Android",
+    "Flutter"
   ],
   "languages": [
     "JavaScript",
